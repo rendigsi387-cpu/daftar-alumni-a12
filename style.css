@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4fff4;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: green;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background-color: white;
+  color: green;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+section {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid green;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+input, button {
+  margin-top: 8px;
+  padding: 8px;
+  width: 100%;
+  max-width: 300px;
+  box-sizing: border-box;
+}
+
+.login-box {
+  background: white;
+  border: 2px solid green;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  margin: 100px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.login-box h2 {
+  color: green;
+}
+
+.note {
+  font-size: 12px;
+  color: gray;
+}

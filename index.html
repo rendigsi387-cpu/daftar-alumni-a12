@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Alumni Kelas A12</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Halaman Login -->
+  <section id="loginPage">
+    <div class="login-box">
+      <h2>Selamat Datang di Alumni Kelas A12</h2>
+      <p>Silakan login untuk melanjutkan</p>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="doLogin()">Login</button>
+      <p class="note">
+        <b>Admin:</b> admin / admin123 <br>
+        <b>Teman:</b> teman / teman123
+      </p>
+    </div>
+  </section>
+
+  <!-- Halaman Utama -->
+  <div id="mainContent" style="display:none;">
+    <header>
+      <h1>📘 Daftar Alumni Kelas A12</h1>
+      <nav id="navMenu">
+        <button onclick="showSection('list')">Daftar Alumni</button>
+        <button id="btnAddMenu" onclick="showSection('add')">Tambah Alumni</button>
+        <button onclick="showSection('about')">Tentang</button>
+        <button onclick="logout()">Logout</button>
+      </nav>
+    </header>
+
+    <section id="listSection">
+      <input type="text" id="searchInput" placeholder="Cari alumni..." oninput="renderList()">
+      <table id="alumniTable">
+        <thead>
+          <tr>
+            <th>Foto</th>
+            <th>Nama</th>
+            <th>Tahun</th>
+            <th>Jurusan</th>
+            <th>Kontak</th>
+            <th id="aksiHeader">Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="addSection" style="display:none;">
+      <h2>Tambah / Edit Data Alumni</h2>
+      <form id="addForm" onsubmit="event.preventDefault(); saveAlumni();">
+        <input type="hidden" id="editIndex">
+
+        <label>Foto (Opsional):</label>
+        <input type="file" id="foto" accept="image/*">
+
+        <label>Nama:</label>
+        <input type="text" id="nama" required>
+
+        <label>Tahun Lulus:</label>
+        <input type="text" id="tahun" required>
+
+        <label>Jurusan:</label>
+        <input type="text" id="jurusan">
+
+        <label>Kontak:</label>
+        <input type="text" id="kontak">
+
+        <button type="submit">Simpan</button>
+      </form>
+    </section>
+
+    <section id="aboutSection" style="display:none;">
+      <h2>Tentang Website Ini</h2>
+      <p>Website ini menampilkan daftar alumni kelas A12 lengkap dengan foto, jurusan, dan tahun kelulusan. Admin dapat menambah, mengedit, dan menghapus data alumni.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
